@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import { Star, ArrowRight } from 'lucide-react';
@@ -29,6 +29,7 @@ export default function ProductCard({
             src={product.imageUrl}
             alt={product.imageAlt || product.name}
             loading="lazy"
+            onError={(e) => { e.currentTarget.onerror = null; e.currentTarget.src = '/images/logo.png'; }}
             className="w-full h-full object-cover"
           />
         </div>
@@ -62,3 +63,4 @@ export default function ProductCard({
     </div>
   );
 }
+

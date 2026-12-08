@@ -1,4 +1,4 @@
-import { ToolItem, GuideItem, BlogPostItem, AffiliateProductItem } from '../types';
+﻿import { ToolItem, GuideItem, BlogPostItem, AffiliateProductItem } from '../types';
 
 export const PROBLEM_CATEGORIES = [
   { name: 'Maintenance', slug: 'maintenance', icon: 'Home' },
@@ -1091,7 +1091,7 @@ export const INITIAL_PRODUCTS: AffiliateProductItem[] = [
   {
     name: 'Premium Wall Paint',
     slug: 'premium-wall-paint',
-    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80',
     imageAlt: 'Paint cans and roller brush',
     description: 'Smooth interior wall paint with reliable coverage and easy cleanup.',
     categoryName: 'Painting Supplies',
@@ -1131,7 +1131,7 @@ export const INITIAL_PRODUCTS: AffiliateProductItem[] = [
   {
     name: 'Measuring Tape',
     slug: 'measuring-tape',
-    imageUrl: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80',
     imageAlt: 'Measuring tape',
     description: 'Accurate retractable measuring tape for walls, rooms, and flooring.',
     categoryName: 'Measuring Tools',
@@ -1151,7 +1151,7 @@ export const INITIAL_PRODUCTS: AffiliateProductItem[] = [
   {
     name: 'Wood Flooring Tiles',
     slug: 'wood-flooring-tiles',
-    imageUrl: 'https://images.unsplash.com/photo-1516455590571-49252e43cd9c?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=600&q=80',
     imageAlt: 'Wood flooring planks',
     description: 'Natural wood flooring planks for warm, inviting interiors.',
     categoryName: 'Flooring Products',
@@ -1189,3 +1189,4 @@ export const INITIAL_PRODUCTS: AffiliateProductItem[] = [
     relatedToolSlugs: ['home-maintenance-schedule-generator', 'home-repair-cost-breakdown-planner'],
   },
 ];
+

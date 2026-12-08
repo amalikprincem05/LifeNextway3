@@ -1,4 +1,4 @@
-const toolsSeed = [
+﻿const toolsSeed = [
   {
     toolNumber: 1,
     slug: 'home-maintenance-schedule-generator',
@@ -1101,7 +1101,7 @@ const productsSeed = [
   {
     name: 'Premium Wall Paint',
     slug: 'premium-wall-paint',
-    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80',
     imageAlt: 'Paint cans and roller brush for interior walls',
     description: 'Low-odor interior wall paint offering smooth coverage and washable finish for living rooms, hallways, and bedrooms.',
     categoryName: 'Painting Supplies',
@@ -1141,7 +1141,7 @@ const productsSeed = [
   {
     name: 'Measuring Tape',
     slug: 'measuring-tape',
-    imageUrl: 'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80',
     imageAlt: 'Yellow retractable measuring tape',
     description: 'Durable 25-ft / 7.5m retractable tape measure with clear fractional/metric markings and locking blade.',
     categoryName: 'Measuring Tools',
@@ -1161,7 +1161,7 @@ const productsSeed = [
   {
     name: 'Wood Flooring Tiles',
     slug: 'wood-flooring-tiles',
-    imageUrl: 'https://images.unsplash.com/photo-1516455590571-49252e43cd9c?auto=format&fit=crop&w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=600&q=80',
     imageAlt: 'Natural wood flooring planks and tiles',
     description: 'Warm natural wood-grain flooring planks designed for inviting living spaces, bedrooms, and home offices.',
     categoryName: 'Flooring Products',
@@ -1201,3 +1201,4 @@ const productsSeed = [
 ];
 
 module.exports = { toolsSeed, guidesSeed, blogPostsSeed, productsSeed };
+
